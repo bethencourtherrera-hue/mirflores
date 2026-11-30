@@ -449,6 +449,14 @@
     .blog-titulo { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.15; color: var(--carbon); margin-bottom: 1rem; }
     .blog-texto p + p, .blog-texto .blog-titulo + p { margin-top: 0.9rem; }
     .blog-texto p:not(.blog-mes) { color: var(--gris); font-size: 0.95rem; line-height: 1.85; }
+
+    /* ── EN PRENSA (Hola) ── */
+    #prensa { background: var(--crema-2); padding: clamp(4rem, 10vw, 7rem) clamp(1.5rem, 6vw, 6rem); text-align: center; }
+    .prensa-wrap { max-width: 720px; margin: 0 auto; }
+    .prensa-wrap p { color: var(--gris); font-size: 1rem; line-height: 1.85; margin-top: 1.2rem; }
+    .prensa-sello { display: inline-block; margin-top: 2rem; font-family: var(--font-display); font-style: italic; font-size: clamp(1.3rem, 3.5vw, 1.7rem); color: var(--carbon); border-top: 1px solid var(--tierra); border-bottom: 1px solid var(--tierra); padding: 0.7rem 1.6rem; }
+    .btn-prensa { display: inline-block; margin-top: 2rem; padding: 0.95rem 1.9rem; border: 1px solid var(--tierra-2); color: var(--tierra-2); font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; transition: background 0.3s var(--ease-out), color 0.3s var(--ease-out); }
+    .btn-prensa:hover, .btn-prensa:focus-visible { background: var(--tierra-2); color: var(--crema); }
     @media (prefers-reduced-motion: reduce) { .boda-carrusel { scroll-behavior: auto; } }
 
     /* ─── SOBRE MÍ ───────────────────────────────────────── */
@@ -1767,6 +1775,7 @@
             <li class="boda-slide" style="aspect-ratio:0.780;--z:1.12;--p:33% 58%"><img src="assets/bodas/novias-10.jpg" width="1600" height="1200" alt="Novia con su ramo, foto de una boda de MirFlores Atelier" loading="lazy" decoding="async" /></li>
             <li class="boda-slide" style="aspect-ratio:0.667"><img src="assets/bodas/novias-11.jpg" width="800" height="1200" alt="Novia con su ramo, foto de una boda de MirFlores Atelier" loading="lazy" decoding="async" /></li>
             <li class="boda-slide" style="aspect-ratio:0.620"><img src="assets/bodas/novias-12.jpg" width="675" height="1200" alt="Novia con su ramo, foto de una boda de MirFlores Atelier" loading="lazy" decoding="async" /></li>
+            <li class="boda-slide" style="aspect-ratio:0.667"><img src="assets/bodas/novias-13.jpg" width="800" height="1200" alt="Novia con su ramo, foto de una boda de MirFlores Atelier" loading="lazy" decoding="async" /></li>
         </ul>
       </div>
       <div class="boda-bloque reveal">
@@ -1825,6 +1834,7 @@
             <li class="boda-slide" style="aspect-ratio:0.780"><img src="assets/bodas/ramos-n07.jpg" width="488" height="473" alt="Ramo de novia hecho a medida por MirFlores Atelier" loading="lazy" decoding="async" /></li>
             <li class="boda-slide" style="aspect-ratio:0.667"><img src="assets/bodas/ramos-n08.jpg" width="801" height="1200" alt="Ramo de novia hecho a medida por MirFlores Atelier" loading="lazy" decoding="async" /></li>
             <li class="boda-slide" style="aspect-ratio:0.780"><img src="assets/bodas/ramos-n09.jpg" width="1050" height="1200" alt="Ramo de novia hecho a medida por MirFlores Atelier" loading="lazy" decoding="async" /></li>
+            <li class="boda-slide" style="aspect-ratio:0.642"><img src="assets/bodas/ramos-n10.jpg" width="770" height="1200" alt="Ramo de novia hecho a medida por MirFlores Atelier" loading="lazy" decoding="async" /></li>
         </ul>
       </div>
       <div class="boda-bloque reveal">
@@ -1984,6 +1994,19 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A12 12 0 003.49 20.52L2 22l1.52-1.49A12 12 0 0020.52 3.48zM12 22a10 10 0 01-5.19-1.45l-.37-.22-3.8.99 1-3.72-.24-.38A10 10 0 1112 22zm5.54-7.47c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.95 1.16-.17.2-.35.22-.65.07a8.2 8.2 0 01-2.42-1.5 9.1 9.1 0 01-1.67-2.09c-.17-.3 0-.46.13-.61l.44-.51c.14-.17.18-.3.27-.5.09-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.23-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.03 1-1.03 2.45s1.05 2.84 1.2 3.04c.14.2 2.07 3.16 5.01 4.43.7.3 1.25.48 1.68.61.7.22 1.34.19 1.85.12.56-.08 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
         Cuéntame tu&nbsp;boda
       </a>
+    </div>
+  </section>
+
+  <!-- ── EN PRENSA: HOLA ───────────────────────────────── -->
+  <section id="prensa" aria-labelledby="prensa-title">
+    <div class="prensa-wrap">
+      <span class="section-label reveal">En prensa</span>
+      <h2 id="prensa-title" class="section-title section-title-lg reveal">Publicada<br><em>en&nbsp;Hola</em></h2>
+      <p class="reveal">Una de nuestras bodas, con la decoración floral de MirFlores Atelier, ha sido publicada en Hola Digital. Una historia preciosa en Alcalá de Henares, contada con&nbsp;flores.</p>
+      <span class="prensa-sello reveal">Decoración floral · MirFlores&nbsp;Atelier</span>
+      <div class="reveal">
+        <a class="btn-prensa" href="https://www.hola.com/novias/20260414894400/vestido-novia-desmontable-boda-alcala-henares/" target="_blank" rel="noopener noreferrer">Leer el reportaje en&nbsp;Hola</a>
+      </div>
     </div>
   </section>
 
