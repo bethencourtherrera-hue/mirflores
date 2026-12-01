@@ -451,12 +451,31 @@
     .blog-texto p:not(.blog-mes) { color: var(--gris); font-size: 0.95rem; line-height: 1.85; }
 
     /* ── EN PRENSA (Hola) ── */
-    #prensa { background: var(--crema-2); padding: clamp(4rem, 10vw, 7rem) clamp(1.5rem, 6vw, 6rem); text-align: center; }
-    .prensa-wrap { max-width: 720px; margin: 0 auto; }
-    .prensa-wrap p { color: var(--gris); font-size: 1rem; line-height: 1.85; margin-top: 1.2rem; }
-    .prensa-sello { display: inline-block; margin-top: 2rem; font-family: var(--font-display); font-style: italic; font-size: clamp(1.3rem, 3.5vw, 1.7rem); color: var(--carbon); border-top: 1px solid var(--tierra); border-bottom: 1px solid var(--tierra); padding: 0.7rem 1.6rem; }
-    .btn-prensa { display: inline-block; margin-top: 2rem; padding: 0.95rem 1.9rem; border: 1px solid var(--tierra-2); color: var(--tierra-2); font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; transition: background 0.3s var(--ease-out), color 0.3s var(--ease-out); }
-    .btn-prensa:hover, .btn-prensa:focus-visible { background: var(--tierra-2); color: var(--crema); }
+    /* ─── EN PRENSA · HOLA ───────────────────────────────── */
+    .prensa-banda { display: block; background: var(--tierra-2); color: var(--crema); text-align: center; padding: 0.9rem 1.25rem; font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; line-height: 1.5; transition: background 0.3s var(--ease-out); }
+    .prensa-banda em { font-family: var(--font-display); font-style: italic; font-size: 1.3rem; letter-spacing: 0.02em; text-transform: none; margin: 0 0.1em; }
+    .prensa-banda span { display: inline-block; margin-left: 0.7rem; padding-bottom: 1px; border-bottom: 1px solid rgba(250,246,240,0.55); white-space: nowrap; }
+    .prensa-banda:hover, .prensa-banda:focus-visible { background: var(--carbon); }
+    #prensa { position: relative; background: var(--carbon); color: var(--crema); padding: clamp(4.5rem, 11vw, 8.5rem) clamp(1.5rem, 6vw, 6rem); overflow: hidden; }
+    #prensa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 12% 8%, rgba(var(--tierra-rgb), 0.30), transparent 55%); pointer-events: none; }
+    .prensa-grid { position: relative; max-width: 1100px; margin: 0 auto; display: grid; gap: 3.5rem; align-items: center; }
+    .prensa-fotos { position: relative; width: min(82%, 400px); margin: 0 auto; padding-bottom: 16%; }
+    .prensa-foto-a { aspect-ratio: 2 / 3; overflow: hidden; box-shadow: 0 34px 60px -24px rgba(0,0,0,0.65); }
+    .prensa-foto-b { position: absolute; right: -9%; bottom: 0; width: 46%; aspect-ratio: 2 / 3; overflow: hidden; border: 6px solid var(--carbon); box-shadow: 0 24px 44px -18px rgba(0,0,0,0.6); }
+    .prensa-texto { text-align: center; }
+    #prensa .section-label { justify-content: center; color: var(--tierra); }
+    .prensa-titulo { font-family: var(--font-display); font-weight: 300; font-size: clamp(3rem, 11vw, 5.8rem); line-height: 0.95; letter-spacing: -0.01em; margin-top: 0.4rem; }
+    .prensa-titulo em { color: var(--tierra); font-style: italic; }
+    .prensa-texto p { color: rgba(250,246,240,0.78); font-size: 1rem; line-height: 1.85; margin-top: 1.4rem; max-width: 34rem; margin-left: auto; margin-right: auto; }
+    .prensa-sello { display: inline-block; margin-top: 2rem; font-family: var(--font-display); font-style: italic; font-size: clamp(1.25rem, 3.5vw, 1.6rem); color: var(--crema); border-top: 1px solid var(--tierra); border-bottom: 1px solid var(--tierra); padding: 0.7rem 1.6rem; }
+    .btn-prensa { display: inline-block; margin-top: 2.2rem; padding: 1rem 2.1rem; background: var(--tierra); border: 1px solid var(--tierra); color: var(--carbon); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; transition: background 0.3s var(--ease-out), color 0.3s var(--ease-out), transform 0.3s var(--ease-out); }
+    .btn-prensa:hover, .btn-prensa:focus-visible { background: var(--crema); border-color: var(--crema); transform: translateY(-2px); }
+    @media (min-width: 900px) {
+      .prensa-grid { grid-template-columns: 5fr 6fr; gap: 5rem; }
+      .prensa-texto { text-align: left; }
+      #prensa .section-label { justify-content: flex-start; }
+      .prensa-texto p { margin-left: 0; margin-right: 0; }
+    }
     @media (prefers-reduced-motion: reduce) { .boda-carrusel { scroll-behavior: auto; } }
 
     /* ─── SOBRE MÍ ───────────────────────────────────────── */
@@ -1743,6 +1762,8 @@
     </div>
   </section>
 
+  <a class="prensa-banda" href="#prensa">Nuestras flores, publicadas en <em>Hola</em><span>Ver reportaje</span></a>
+
   <!-- ── BODAS ─────────────────────────────────────────── -->
   <section id="bodas" aria-labelledby="bodas-title">
     <div class="bodas-header">
@@ -1999,13 +2020,23 @@
 
   <!-- ── EN PRENSA: HOLA ───────────────────────────────── -->
   <section id="prensa" aria-labelledby="prensa-title">
-    <div class="prensa-wrap">
-      <span class="section-label reveal">En prensa</span>
-      <h2 id="prensa-title" class="section-title section-title-lg reveal">Publicada<br><em>en&nbsp;Hola</em></h2>
-      <p class="reveal">Una de nuestras bodas, con la decoración floral de MirFlores Atelier, ha sido publicada en Hola Digital. Una historia preciosa en Alcalá de Henares, contada con&nbsp;flores.</p>
-      <span class="prensa-sello reveal">Decoración floral · MirFlores&nbsp;Atelier</span>
-      <div class="reveal">
-        <a class="btn-prensa" href="https://www.hola.com/novias/20260414894400/vestido-novia-desmontable-boda-alcala-henares/" target="_blank" rel="noopener noreferrer">Leer el reportaje en&nbsp;Hola</a>
+    <div class="prensa-grid">
+      <div class="prensa-fotos reveal">
+        <div class="prensa-foto-a">
+          <img src="assets/bodas/novias-13.jpg" width="800" height="1200" alt="Novia sonriendo en un jardín con el ramo de MirFlores Atelier" loading="lazy" />
+        </div>
+        <div class="prensa-foto-b">
+          <img src="assets/bodas/ramos-n10.jpg" width="770" height="1200" alt="Detalle del ramo de novia con cinta de seda, obra de MirFlores Atelier" loading="lazy" />
+        </div>
+      </div>
+      <div class="prensa-texto">
+        <span class="section-label reveal">En prensa</span>
+        <h2 id="prensa-title" class="prensa-titulo reveal">Publicada<br><em>en&nbsp;Hola</em></h2>
+        <p class="reveal">Una de nuestras bodas, con la decoración floral de MirFlores Atelier, ha sido publicada en Hola Digital. Una historia preciosa en Alcalá de Henares, contada con&nbsp;flores.</p>
+        <span class="prensa-sello reveal">Decoración floral · MirFlores&nbsp;Atelier</span>
+        <div class="reveal">
+          <a class="btn-prensa" href="https://www.hola.com/novias/20260414894400/vestido-novia-desmontable-boda-alcala-henares/" target="_blank" rel="noopener noreferrer">Leer el reportaje en&nbsp;Hola</a>
+        </div>
       </div>
     </div>
   </section>
