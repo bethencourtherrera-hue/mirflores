@@ -35,7 +35,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400;1,500&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400;1,500&family=DM+Sans:wght@300;400&family=Playfair+Display:wght@900&display=swap" rel="stylesheet" />
 
   <style>
     /* ─── TOKENS ─────────────────────────────────────────── */
@@ -459,15 +459,16 @@
     #prensa { position: relative; background: var(--carbon); color: var(--crema); padding: clamp(4.5rem, 11vw, 8.5rem) clamp(1.5rem, 6vw, 6rem); overflow: hidden; }
     #prensa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 12% 8%, rgba(var(--tierra-rgb), 0.30), transparent 55%); pointer-events: none; }
     .prensa-grid { position: relative; max-width: 1100px; margin: 0 auto; display: grid; gap: 3.5rem; align-items: center; }
-    .prensa-fotos { position: relative; width: min(82%, 400px); margin: 0 auto; padding-bottom: 16%; }
+    .prensa-fotos { position: relative; width: min(100%, 420px); margin: 0 auto; }
     .prensa-foto-a { aspect-ratio: 2 / 3; overflow: hidden; box-shadow: 0 34px 60px -24px rgba(0,0,0,0.65); }
-    .prensa-foto-b { position: absolute; right: -9%; bottom: 0; width: 46%; aspect-ratio: 2 / 3; overflow: hidden; border: 6px solid var(--carbon); box-shadow: 0 24px 44px -18px rgba(0,0,0,0.6); }
     .prensa-texto { text-align: center; }
     #prensa .section-label { justify-content: center; color: var(--tierra); }
     .prensa-titulo { font-family: var(--font-display); font-weight: 300; font-size: clamp(3rem, 11vw, 5.8rem); line-height: 0.95; letter-spacing: -0.01em; margin-top: 0.4rem; }
     .prensa-titulo em { color: var(--tierra); font-style: italic; }
     .prensa-texto p { color: rgba(250,246,240,0.78); font-size: 1rem; line-height: 1.85; margin-top: 1.4rem; max-width: 34rem; margin-left: auto; margin-right: auto; }
-    .prensa-sello { display: inline-block; margin-top: 2rem; font-family: var(--font-display); font-style: italic; font-size: clamp(1.25rem, 3.5vw, 1.6rem); color: var(--crema); border-top: 1px solid var(--tierra); border-bottom: 1px solid var(--tierra); padding: 0.7rem 1.6rem; }
+    .prensa-logo { display: inline-block; margin-top: 0.5rem; padding: 0.12em 0.22em; background: #fff; color: #d8001c; font-family: 'Playfair Display', var(--font-display), serif; font-weight: 900; letter-spacing: -0.03em; line-height: 1; }
+    .prensa-cita { margin-top: 1.6rem; padding: 1.2rem 0; border-top: 1px solid var(--tierra); border-bottom: 1px solid var(--tierra); font-family: var(--font-display); font-style: italic; font-size: clamp(1.3rem, 3.6vw, 1.65rem); line-height: 1.4; }
+    .prensa-cita cite { display: block; margin-top: 0.7rem; font-family: inherit; font-style: normal; font-size: 0.9rem; letter-spacing: 0.1em; color: var(--tierra); }
     .btn-prensa { display: inline-block; margin-top: 2.2rem; padding: 1rem 2.1rem; background: var(--tierra); border: 1px solid var(--tierra); color: var(--carbon); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; transition: background 0.3s var(--ease-out), color 0.3s var(--ease-out), transform 0.3s var(--ease-out); }
     .btn-prensa:hover, .btn-prensa:focus-visible { background: var(--crema); border-color: var(--crema); transform: translateY(-2px); }
     @media (min-width: 900px) {
@@ -1762,7 +1763,7 @@
     </div>
   </section>
 
-  <a class="prensa-banda" href="#prensa">Nuestras flores, publicadas en <em>Hola</em><span>Ver reportaje</span></a>
+  <a class="prensa-banda" href="#prensa">Nuestras flores, publicadas en <em>&iexcl;HOLA!</em><span>Ver reportaje</span></a>
 
   <!-- ── BODAS ─────────────────────────────────────────── -->
   <section id="bodas" aria-labelledby="bodas-title">
@@ -2023,19 +2024,16 @@
     <div class="prensa-grid">
       <div class="prensa-fotos reveal">
         <div class="prensa-foto-a">
-          <img src="assets/bodas/novias-13.jpg" width="800" height="1200" alt="Novia sonriendo en un jardín con el ramo de MirFlores Atelier" loading="lazy" />
-        </div>
-        <div class="prensa-foto-b">
-          <img src="assets/bodas/ramos-n10.jpg" width="770" height="1200" alt="Detalle del ramo de novia con cinta de seda, obra de MirFlores Atelier" loading="lazy" />
+          <img src="assets/bodas/prensa-ramo.jpg" width="1029" height="1526" alt="Novia con un ramo de gerberas de tallo largo de MirFlores Atelier, publicado en ¡HOLA!" loading="lazy" />
         </div>
       </div>
       <div class="prensa-texto">
         <span class="section-label reveal">En prensa</span>
-        <h2 id="prensa-title" class="prensa-titulo reveal">Publicada<br><em>en&nbsp;Hola</em></h2>
-        <p class="reveal">Una de nuestras bodas, con la decoración floral de MirFlores Atelier, ha sido publicada en Hola Digital. Una historia preciosa en Alcalá de Henares, contada con&nbsp;flores.</p>
-        <span class="prensa-sello reveal">Decoración floral · MirFlores&nbsp;Atelier</span>
+        <h2 id="prensa-title" class="prensa-titulo reveal">Publicada en<br><span class="prensa-logo">&iexcl;HOLA!</span></h2>
+        <p class="reveal">El reportaje de la boda de Raquel, en Alcal&aacute; de Henares, dedica un apartado a su ramo: gerberas de tallo largo, la flor que protagoniz&oacute;&nbsp;tambi&eacute;n</p>
+        <blockquote class="prensa-cita reveal">&laquo;toda la decoraci&oacute;n de la boda. Un trabajo de <strong>MirFlores&nbsp;Atelier</strong>&raquo;<cite>&iexcl;HOLA! &middot; Ramo de tendencia</cite></blockquote>
         <div class="reveal">
-          <a class="btn-prensa" href="https://www.hola.com/novias/20260414894400/vestido-novia-desmontable-boda-alcala-henares/" target="_blank" rel="noopener noreferrer">Leer el reportaje en&nbsp;Hola</a>
+          <a class="btn-prensa" href="https://www.hola.com/novias/20260414894400/vestido-novia-desmontable-boda-alcala-henares/" target="_blank" rel="noopener noreferrer">Leer el reportaje completo</a>
         </div>
       </div>
     </div>
