@@ -358,6 +358,21 @@
     }
 
     /* ─── SECTIONS SHARED ───────────────────────────────── */
+
+    /* ── CORONAS DE NAVIDAD ── */
+    #navidad { padding: clamp(4rem, 3rem + 5vw, 7rem) 1.5rem; background: var(--crema-2); }
+    .navidad-header { max-width: 640px; margin: 0 auto 2.5rem; text-align: center; }
+    .navidad-header .section-label { justify-content: center; }
+    .navidad-header p { margin-top: 1rem; }
+    .navidad-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; max-width: 1100px; margin: 0 auto; }
+    .navidad-card { margin: 0; position: relative; overflow: hidden; border-radius: 4px; background: #fff; }
+    .navidad-card img { display: block; width: 100%; height: 100%; aspect-ratio: 4/5; object-fit: cover; transition: transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+    .navidad-card figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2.5rem 1.1rem 1rem; color: #fff; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; background: linear-gradient(to top, rgba(20,20,20,0.65), transparent); }
+    .navidad-card figcaption small { display: block; font-family: 'DM Sans', sans-serif; font-size: 0.78rem; opacity: 0.85; letter-spacing: 0.03em; }
+    @media (hover: hover) { .navidad-card:hover img { transform: scale(1.04); } }
+    .navidad-cta { margin-top: 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.9rem; text-align: center; }
+    .navidad-cta p { margin: 0; }
+    @media (min-width: 720px) { .navidad-grid { grid-template-columns: repeat(3, 1fr); } }
     section { position: relative; }
     .section-label {
       display: flex;
@@ -1724,6 +1739,7 @@
       <li><a href="#sobre">Sobre&nbsp;mí</a></li>
       <li><a href="#galeria">Galería</a></li>
       <li><a href="#talleres">Talleres</a></li>
+      <li><a href="#navidad">Navidad</a></li>
       <li><a href="#temporada">Flores</a></li>
       <li><a href="#blog">Blog</a></li>
       <li><a href="#resenas">Reseñas</a></li>
@@ -1742,6 +1758,7 @@
     <a href="#sobre" class="mobile-link">Sobre&nbsp;mí</a>
     <a href="#galeria" class="mobile-link">Galería</a>
     <a href="#talleres" class="mobile-link">Talleres</a>
+    <a href="#navidad" class="mobile-link">Navidad</a>
     <a href="#temporada" class="mobile-link">Flores</a>
     <a href="#blog" class="mobile-link">Blog</a>
     <a href="#resenas" class="mobile-link">Reseñas</a>
@@ -2432,6 +2449,25 @@
   </section>
 
   <!-- ── FLORES DE TEMPORADA ───────────────────────────── -->
+  <!-- ── CORONAS DE NAVIDAD ───────────────────────────── -->
+  <section id="navidad" aria-labelledby="navidad-title">
+    <div class="navidad-header">
+      <span class="section-label reveal">Navidad</span>
+      <h2 id="navidad-title" class="section-title section-title-lg reveal">Coronas<br><em>naturales</em></h2>
+      <p class="reveal">Abeto, ciprés y pino frescos, hojas de magnolia, naranjas secas, algodón y un lazo de tela. Cada corona se hace a mano y a tu gusto: dinos el tamaño, los colores y para dónde es.</p>
+    </div>
+    <div class="navidad-grid">
+      <figure class="navidad-card reveal" style="transition-delay:0s"><img src="assets/corona-navidad-01.jpg" width="900" height="1037" alt="Corona natural de Navidad de abeto y magnolia con lazo rojo y naranjas secas" loading="lazy" decoding="async" /><figcaption>Corona natural<small>Lazo rojo · naranjas secas</small></figcaption></figure>
+      <figure class="navidad-card reveal" style="transition-delay:0.1s"><img src="assets/corona-navidad-02.jpg" width="900" height="1107" alt="Corona navideña de pino y ciprés con hojas de magnolia y algodón sobre fondo azul" loading="lazy" decoding="async" /><figcaption>Corona con algodón<small>Magnolia · ciprés · pino</small></figcaption></figure>
+      <figure class="navidad-card reveal" style="transition-delay:0.2s"><img src="assets/corona-navidad-03.jpg" width="900" height="1320" alt="Miriam montando una corona de Navidad con hojas de magnolia y naranjas secas" loading="lazy" decoding="async" /><figcaption>Hecha a mano<small>En el taller de MirFlores</small></figcaption></figure>
+    </div>
+    <div class="navidad-cta reveal" id="navidad-cta">
+      <p><em>Pedidos de coronas hasta el 21&nbsp;de&nbsp;diciembre.</em></p>
+      <a href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20una%20corona%20de%20Navidad" target="_blank" rel="noopener noreferrer" class="btn-primary">Pedir mi corona</a>
+      <script>if (new Date() >= new Date(2026, 11, 22)) document.getElementById('navidad-cta').remove();</script>
+    </div>
+  </section>
+
   <section id="temporada" aria-labelledby="temporada-title">
     <div class="temporada-header">
       <span class="section-label reveal">Un año entre flores</span>
