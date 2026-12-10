@@ -373,6 +373,19 @@
     .navidad-cta { margin-top: 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.9rem; text-align: center; }
     .navidad-cta p { margin: 0; }
     @media (min-width: 720px) { .navidad-grid { grid-template-columns: repeat(3, 1fr); } }
+    .tienda { max-width: 1100px; margin: 0 auto 3.5rem; }
+    .tienda-titulo { font-family: var(--font-display); font-size: 1.9rem; font-weight: 500; text-align: center; margin: 0 0 1.25rem; }
+    .tienda-grid { list-style: none; margin: 0 auto 3rem; padding: 0; display: grid; grid-template-columns: 1fr; gap: 1.25rem; max-width: 420px; }
+    .tienda-card { display: flex; flex-direction: column; background: #fff; border-radius: 4px; overflow: hidden; }
+    .tienda-card img { display: block; width: 100%; height: auto; aspect-ratio: 3/4; object-fit: cover; }
+    .tienda-grid-centros img { aspect-ratio: 3/2; object-position: 50% 45%; }
+    .tienda-info { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; padding: 1.1rem 1rem 1.3rem; text-align: center; }
+    .tienda-info h4 { font-family: var(--font-display); font-size: 1.45rem; font-weight: 500; margin: 0; }
+    .tienda-info h4 span { display: block; font-family: var(--font-body); font-size: 0.8rem; font-weight: 400; color: var(--gris); }
+    .tienda-precio { font-size: 1.15rem; margin: 0; color: var(--tierra-2); }
+    .tienda-nota { text-align: center; font-size: 0.9rem; margin: -1rem 0 0; }
+    .tienda-nota a { color: var(--tierra-2); text-decoration: underline; }
+    @media (min-width: 720px) { .tienda-grid { grid-template-columns: repeat(3, 1fr); max-width: none; } }
     section { position: relative; }
     .section-label {
       display: flex;
@@ -2455,6 +2468,64 @@
       <span class="section-label reveal">Navidad</span>
       <h2 id="navidad-title" class="section-title section-title-lg reveal">Coronas<br><em>naturales</em></h2>
       <p class="reveal">Abeto, ciprés y pino frescos, hojas de magnolia, naranjas secas, algodón y un lazo de tela. Cada corona se hace a mano y a tu gusto: dinos el tamaño, los colores y para dónde es.</p>
+    </div>
+    <div class="tienda" id="navidad-tienda">
+      <h3 class="tienda-titulo reveal">Coronas de Navidad</h3>
+      <ul class="tienda-grid">
+        <li class="tienda-card reveal" style="transition-delay:0.0s">
+          <img src="assets/tienda-corona-s.jpg" width="800" height="1067" alt="Corona de Navidad natural talla S con lazo rojo largo y piñas" loading="lazy" decoding="async" />
+          <div class="tienda-info">
+            <h4>Corona S <span>35&nbsp;cm aprox.</span></h4>
+            <p class="tienda-precio">85&nbsp;€</p>
+            <a href="https://buy.stripe.com/9B68wR3UM1uXcn59zd2VG07" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar corona talla S por 85 euros">Comprar</a>
+          </div>
+        </li>
+        <li class="tienda-card reveal" style="transition-delay:0.1s">
+          <img src="assets/tienda-corona-m.jpg" width="800" height="1067" alt="Corona de Navidad natural talla M con lazo verde, bayas rojas y naranja seca" loading="lazy" decoding="async" />
+          <div class="tienda-info">
+            <h4>Corona M <span>45&nbsp;cm aprox.</span></h4>
+            <p class="tienda-precio">125&nbsp;€</p>
+            <a href="https://buy.stripe.com/9B6aEZdvma1t3QzcLp2VG08" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar corona talla M por 125 euros">Comprar</a>
+          </div>
+        </li>
+        <li class="tienda-card reveal" style="transition-delay:0.2s">
+          <img src="assets/tienda-corona-l.jpg" width="800" height="1067" alt="Corona de Navidad natural talla L con naranjas y lazo de cuadros" loading="lazy" decoding="async" />
+          <div class="tienda-info">
+            <h4>Corona L <span>60&nbsp;cm aprox.</span></h4>
+            <p class="tienda-precio">185&nbsp;€</p>
+            <a href="https://buy.stripe.com/4gMdRb0IAa1t3Qzh1F2VG0c" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar corona talla L por 185 euros">Comprar</a>
+          </div>
+        </li>
+      </ul>
+      <h3 class="tienda-titulo reveal">Centros de mesa</h3>
+      <ul class="tienda-grid tienda-grid-centros">
+        <li class="tienda-card reveal" style="transition-delay:0.0s">
+          <img src="assets/tienda-centro-s.jpg" width="800" height="731" alt="Centro de mesa navideño talla S de verdes naturales y bayas rojas" loading="lazy" decoding="async" />
+          <div class="tienda-info">
+            <h4>Centro S <span>30&nbsp;cm aprox.</span></h4>
+            <p class="tienda-precio">60&nbsp;€</p>
+            <a href="https://buy.stripe.com/28EdRb3UM5Ldbj1bHl2VG09" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar centro talla S por 60 euros">Comprar</a>
+          </div>
+        </li>
+        <li class="tienda-card reveal" style="transition-delay:0.1s">
+          <img src="assets/tienda-centro-m.jpg" width="800" height="400" alt="Centro de mesa navideño alargado talla M con lazo rojo y piñas" loading="lazy" decoding="async" />
+          <div class="tienda-info">
+            <h4>Centro M <span>50&nbsp;cm aprox.</span></h4>
+            <p class="tienda-precio">105&nbsp;€</p>
+            <a href="https://buy.stripe.com/3cI14p76Yc9BaeXcLp2VG0a" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar centro talla M por 105 euros">Comprar</a>
+          </div>
+        </li>
+        <li class="tienda-card reveal" style="transition-delay:0.2s">
+          <img src="assets/tienda-centro-l.jpg" width="800" height="400" alt="Centro de mesa navideño alargado talla L con naranjas y lazos" loading="lazy" decoding="async" />
+          <div class="tienda-info">
+            <h4>Centro L <span>75&nbsp;cm aprox.</span></h4>
+            <p class="tienda-precio">150&nbsp;€</p>
+            <a href="https://buy.stripe.com/5kQ3cx76YflN9aTeTx2VG0b" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar centro talla L por 150 euros">Comprar</a>
+          </div>
+        </li>
+      </ul>
+      <p class="tienda-nota reveal">IVA incluido · Pago seguro con Stripe · Pide con 3 días de antelación, hasta el 21 de diciembre.<br>Colores y decoración a elegir: <a href="https://wa.me/34722421637?text=Hola%2C%20quiero%20elegir%20los%20colores%20de%20mi%20pedido%20de%20Navidad" target="_blank" rel="noopener noreferrer">cuéntanos los tuyos por WhatsApp</a>.</p>
+      <script>if (new Date() >= new Date(2026, 11, 22)) document.getElementById('navidad-tienda').remove();</script>
     </div>
     <div class="navidad-grid">
       <figure class="navidad-card reveal" style="transition-delay:0s"><img src="assets/corona-navidad-01.jpg" width="900" height="1037" alt="Corona natural de Navidad de abeto y magnolia con lazo rojo y naranjas secas" loading="lazy" decoding="async" /><figcaption>Corona natural<small>Lazo rojo · naranjas secas</small></figcaption></figure>
