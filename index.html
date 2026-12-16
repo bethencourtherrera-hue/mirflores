@@ -3433,11 +3433,19 @@
     /* ── Calendario de talleres ────────────────────
        Para añadir fechas, rellena este array. Formato:
        { fecha: 'AAAA-MM-DD', taller: 'Taller de ramos', hora: '17:00', plazas: 8, reservadas: 0, precio: 75, pago: 'https://buy.stripe.com/...' }
-       (plazas, reservadas, precio y pago son opcionales; reservadas descuenta plazas a mano y pago es el enlace de Stripe). Las fechas pasadas se ocultan solas. */
+       (plazas, reservadas, precio y pago son opcionales; reservadas descuenta plazas a mano y pago es el enlace de Stripe).
+       Opcionales: nota (texto pequeño) y reservas: [{ etiqueta, href }] para talleres que se reservan fuera (sustituye al botón de WhatsApp). Las fechas pasadas se ocultan solas. */
     var TALLERES_FECHAS = [
       { fecha: '2026-11-20', taller: 'Taller de coronas navideñas', hora: '18:00', plazas: 8, reservadas: 8, precio: 75, pago: 'https://buy.stripe.com/7sYfZjdvma1tevd9zd2VG00' },
       { fecha: '2026-11-26', taller: 'Taller de coronas de adviento', hora: '18:30', lugar: 'Kappu Kokoro', plazas: 8, reservadas: 0, precio: 75, pago: 'https://buy.stripe.com/5kQbJ376Y2z172LeTx2VG01' },
-      { fecha: '2026-12-03', taller: 'Taller de centros de mesa', hora: '18:30', lugar: 'Kappu Kokoro', plazas: 8, reservadas: 0, precio: 85, pago: 'https://buy.stripe.com/fZufZj1MEa1tbj1aDh2VG04' }
+      { fecha: '2026-12-03', taller: 'Taller de centros de mesa', hora: '18:30', lugar: 'Kappu Kokoro', plazas: 8, reservadas: 0, precio: 85, pago: 'https://buy.stripe.com/fZufZj1MEa1tbj1aDh2VG04' },
+      { fecha: '2026-12-19', taller: 'Taller de corona navideña', hora: '11:00 a 13:00', lugar: 'Jardín Botánico de la Universidad de Alcalá', plazas: 10, reservadas: 0, precio: 65,
+        nota: 'Inscripciones hasta el 18 de diciembre, a través del Jardín Botánico.',
+        reservas: [{ etiqueta: 'Llamar: 918 856 406', href: 'tel:+34918856406' }, { etiqueta: 'Escribir al Botánico', href: 'mailto:jardin.botanico@uah.es?subject=Reserva%20taller%20de%20corona%20navide%C3%B1a' }] },
+      { fecha: '2026-12-19', taller: 'Taller de corona navideña', hora: '17:00 a 19:00', lugar: 'La Sostenible, Alcalá de Henares', pago: 'https://buy.stripe.com/bJe28tbne6PhfzhdPt2VG0d' },
+      { fecha: '2026-12-20', taller: 'Taller de corona navideña', hora: '11:00 a 13:00', lugar: 'Jardín Botánico de la Universidad de Alcalá', plazas: 10, reservadas: 0, precio: 65,
+        nota: 'Inscripciones hasta el 18 de diciembre, a través del Jardín Botánico.',
+        reservas: [{ etiqueta: 'Llamar: 918 856 406', href: 'tel:+34918856406' }, { etiqueta: 'Escribir al Botánico', href: 'mailto:jardin.botanico@uah.es?subject=Reserva%20taller%20de%20corona%20navide%C3%B1a' }] }
     ];
     (function() {
       var WA = '34722421637';
@@ -3539,6 +3547,23 @@
               ag.appendChild(foto); ag.appendChild(txt);
               row.appendChild(ag);
               row.appendChild(crearWa('Hola, me gustaría que me avisarais cuando haya nuevas fechas de talleres 🌸', 'Avísame de nuevas fechas'));
+              detalleEl.appendChild(row);
+              return;
+            }
+            if (e.nota) {
+              var nt = document.createElement('p');
+              nt.className = 'cal-hint';
+              nt.textContent = e.nota;
+              row.appendChild(nt);
+            }
+            if (e.reservas && e.reservas.length) {
+              e.reservas.forEach(function(r) {
+                var ext = document.createElement('a');
+                ext.className = 'cal-wa';
+                ext.href = r.href;
+                ext.textContent = r.etiqueta;
+                row.appendChild(ext);
+              });
               detalleEl.appendChild(row);
               return;
             }
