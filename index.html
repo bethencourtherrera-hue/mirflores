@@ -1711,6 +1711,9 @@
       outline-offset: 3px;
     }
   </style>
+
+  <!-- Estadísticas anónimas sin cookies (Umami). data-domains: solo cuenta en la web real, no en pruebas locales. -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="97cb0ac7-aa56-4126-9b82-ff4baf5f32de" data-domains="www.mirflores.com,mirflores.com"></script>
 </head>
 <body>
 
@@ -2045,7 +2048,7 @@
       </div>
     </div>
     <div class="bodas-cta reveal">
-      <a href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20de%20mi%20boda%20%F0%9F%8C%B8" target="_blank" rel="noopener noreferrer" class="btn-wa">
+      <a data-umami-event="whatsapp-bodas" href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20de%20mi%20boda%20%F0%9F%8C%B8" target="_blank" rel="noopener noreferrer" class="btn-wa">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A12 12 0 003.49 20.52L2 22l1.52-1.49A12 12 0 0020.52 3.48zM12 22a10 10 0 01-5.19-1.45l-.37-.22-3.8.99 1-3.72-.24-.38A10 10 0 1112 22zm5.54-7.47c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.95 1.16-.17.2-.35.22-.65.07a8.2 8.2 0 01-2.42-1.5 9.1 9.1 0 01-1.67-2.09c-.17-.3 0-.46.13-.61l.44-.51c.14-.17.18-.3.27-.5.09-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.23-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.03 1-1.03 2.45s1.05 2.84 1.2 3.04c.14.2 2.07 3.16 5.01 4.43.7.3 1.25.48 1.68.61.7.22 1.34.19 1.85.12.56-.08 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
         Cuéntame tu&nbsp;boda
       </a>
@@ -2112,7 +2115,7 @@
           <p>Primero Divina y después Alegría, mis inseparables teckels, han formado parte de este universo desde sus comienzos. Del mismo modo que Picasso encontró inspiración en su querido Lump, Divina se convirtió en la inspiración del logotipo de MirFlores Atelier: un pequeño homenaje a esa complicidad silenciosa que también forma parte de mi vida y de mi manera de&nbsp;crear.</p>
           <p>Porque, al fin y al cabo, MirFlores Atelier no es simplemente un taller floral. Es la expresión de todo aquello que soy, de lo que he aprendido y de cuanto todavía sueño con&nbsp;crear.</p>
         </div>
-        <a
+        <a data-umami-event="whatsapp-sobre-mi"
           href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20de%20mis%20flores%20%F0%9F%8C%B8"
           class="btn-wa reveal"
           target="_blank"
@@ -2299,7 +2302,7 @@
              quita los "hidden" de .taller-tabs, .taller-panels y .talleres-right, y la clase "sin-fechas". -->
         <div class="talleres-aviso reveal">
           <p>Próximos talleres muy pronto · Escríbeme para apuntarte a la lista</p>
-          <a href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20que%20me%20avisarais%20cuando%20haya%20nuevas%20fechas%20de%20talleres%20%F0%9F%8C%B8" target="_blank" rel="noopener noreferrer" class="cal-wa">
+          <a data-umami-event="lista-talleres" href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20que%20me%20avisarais%20cuando%20haya%20nuevas%20fechas%20de%20talleres%20%F0%9F%8C%B8" target="_blank" rel="noopener noreferrer" class="cal-wa">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A12 12 0 003.49 20.52L2 22l1.52-1.49A12 12 0 0020.52 3.48zM12 22a10 10 0 01-5.19-1.45l-.37-.22-3.8.99 1-3.72-.24-.38A10 10 0 1112 22zm5.54-7.47c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.95 1.16-.17.2-.35.22-.65.07a8.2 8.2 0 01-2.42-1.5 9.1 9.1 0 01-1.67-2.09c-.17-.3 0-.46.13-.61l.44-.51c.14-.17.18-.3.27-.5.09-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.23-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.03 1-1.03 2.45s1.05 2.84 1.2 3.04c.14.2 2.07 3.16 5.01 4.43.7.3 1.25.48 1.68.61.7.22 1.34.19 1.85.12.56-.08 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
             Avísame por WhatsApp
           </a>
@@ -2452,7 +2455,7 @@
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A12 12 0 003.49 20.52L2 22l1.52-1.49A12 12 0 0020.52 3.48zM12 22a10 10 0 01-5.19-1.45l-.37-.22-3.8.99 1-3.72-.24-.38A10 10 0 1112 22zm5.54-7.47c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.95 1.16-.17.2-.35.22-.65.07a8.2 8.2 0 01-2.42-1.5 9.1 9.1 0 01-1.67-2.09c-.17-.3 0-.46.13-.61l.44-.51c.14-.17.18-.3.27-.5.09-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.23-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.03 1-1.03 2.45s1.05 2.84 1.2 3.04c.14.2 2.07 3.16 5.01 4.43.7.3 1.25.48 1.68.61.7.22 1.34.19 1.85.12.56-.08 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
               Enviar por&nbsp;WhatsApp
             </button>
-            <a
+            <a data-umami-event="whatsapp-talleres"
               href="https://wa.me/34722421637"
               target="_blank"
               rel="noopener noreferrer"
@@ -2485,7 +2488,7 @@
           <div class="tienda-info">
             <h4>Corona S <span>35&nbsp;cm aprox.</span></h4>
             <p class="tienda-precio">85&nbsp;€</p>
-            <a href="https://buy.stripe.com/9B68wR3UM1uXcn59zd2VG07" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar corona talla S por 85 euros">Comprar</a>
+            <a data-umami-event="stripe-corona-s" href="https://buy.stripe.com/9B68wR3UM1uXcn59zd2VG07" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar corona talla S por 85 euros">Comprar</a>
           </div>
         </li>
         <li class="tienda-card reveal" style="transition-delay:0.1s">
@@ -2493,7 +2496,7 @@
           <div class="tienda-info">
             <h4>Corona M <span>45&nbsp;cm aprox.</span></h4>
             <p class="tienda-precio">125&nbsp;€</p>
-            <a href="https://buy.stripe.com/9B6aEZdvma1t3QzcLp2VG08" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar corona talla M por 125 euros">Comprar</a>
+            <a data-umami-event="stripe-corona-m" href="https://buy.stripe.com/9B6aEZdvma1t3QzcLp2VG08" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar corona talla M por 125 euros">Comprar</a>
           </div>
         </li>
         <li class="tienda-card reveal" style="transition-delay:0.2s">
@@ -2501,7 +2504,7 @@
           <div class="tienda-info">
             <h4>Corona L <span>60&nbsp;cm aprox.</span></h4>
             <p class="tienda-precio">185&nbsp;€</p>
-            <a href="https://buy.stripe.com/4gMdRb0IAa1t3Qzh1F2VG0c" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar corona talla L por 185 euros">Comprar</a>
+            <a data-umami-event="stripe-corona-l" href="https://buy.stripe.com/4gMdRb0IAa1t3Qzh1F2VG0c" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar corona talla L por 185 euros">Comprar</a>
           </div>
         </li>
       </ul>
@@ -2512,7 +2515,7 @@
           <div class="tienda-info">
             <h4>Centro S <span>30&nbsp;cm aprox.</span></h4>
             <p class="tienda-precio">60&nbsp;€</p>
-            <a href="https://buy.stripe.com/28EdRb3UM5Ldbj1bHl2VG09" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar centro talla S por 60 euros">Comprar</a>
+            <a data-umami-event="stripe-centro-s" href="https://buy.stripe.com/28EdRb3UM5Ldbj1bHl2VG09" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar centro talla S por 60 euros">Comprar</a>
           </div>
         </li>
         <li class="tienda-card reveal" style="transition-delay:0.1s">
@@ -2520,7 +2523,7 @@
           <div class="tienda-info">
             <h4>Centro M <span>50&nbsp;cm aprox.</span></h4>
             <p class="tienda-precio">105&nbsp;€</p>
-            <a href="https://buy.stripe.com/3cI14p76Yc9BaeXcLp2VG0a" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar centro talla M por 105 euros">Comprar</a>
+            <a data-umami-event="stripe-centro-m" href="https://buy.stripe.com/3cI14p76Yc9BaeXcLp2VG0a" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar centro talla M por 105 euros">Comprar</a>
           </div>
         </li>
         <li class="tienda-card reveal" style="transition-delay:0.2s">
@@ -2528,16 +2531,16 @@
           <div class="tienda-info">
             <h4>Centro L <span>75&nbsp;cm aprox.</span></h4>
             <p class="tienda-precio">150&nbsp;€</p>
-            <a href="https://buy.stripe.com/5kQ3cx76YflN9aTeTx2VG0b" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar centro talla L por 150 euros">Comprar</a>
+            <a data-umami-event="stripe-centro-l" href="https://buy.stripe.com/5kQ3cx76YflN9aTeTx2VG0b" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Comprar centro talla L por 150 euros">Comprar</a>
           </div>
         </li>
       </ul>
-      <p class="tienda-nota reveal">IVA incluido · Pago seguro con Stripe · Pide con 3 días de antelación, hasta el 21 de diciembre.<br>Colores y decoración a elegir: <a href="https://wa.me/34722421637?text=Hola%2C%20quiero%20elegir%20los%20colores%20de%20mi%20pedido%20de%20Navidad" target="_blank" rel="noopener noreferrer">cuéntanos los tuyos por WhatsApp</a>.</p>
+      <p class="tienda-nota reveal">IVA incluido · Pago seguro con Stripe · Pide con 3 días de antelación, hasta el 21 de diciembre.<br>Colores y decoración a elegir: <a data-umami-event="whatsapp-navidad" href="https://wa.me/34722421637?text=Hola%2C%20quiero%20elegir%20los%20colores%20de%20mi%20pedido%20de%20Navidad" target="_blank" rel="noopener noreferrer">cuéntanos los tuyos por WhatsApp</a>.</p>
       <script>if (new Date() >= new Date(2026, 11, 22)) document.getElementById('navidad-tienda').remove();</script>
     </div>
     <div class="navidad-cta reveal" id="navidad-cta">
       <p><em>Pedidos de coronas hasta el 21&nbsp;de&nbsp;diciembre.</em></p>
-      <a href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20una%20corona%20de%20Navidad" target="_blank" rel="noopener noreferrer" class="btn-primary">Pedir mi corona</a>
+      <a data-umami-event="whatsapp-navidad" href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20una%20corona%20de%20Navidad" target="_blank" rel="noopener noreferrer" class="btn-primary">Pedir mi corona</a>
       <script>if (new Date() >= new Date(2026, 11, 22)) document.getElementById('navidad-cta').remove();</script>
     </div>
   </section>
@@ -2798,7 +2801,7 @@
       <p>En MirFlores prefiero escuchar a la naturaleza, trabajar con lo mejor que nos ofrece cada momento y dejar que cada estación haga diferente cada ramo.</p>
       <p>Porque las flores, como tantas cosas bonitas, tienen su momento.</p>
       <p class="cierre-final">Y merece la pena esperarlo.</p>
-      <a href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20un%20ramo%20de%20temporada%20%F0%9F%8C%B8" target="_blank" rel="noopener noreferrer" class="btn-primary">
+      <a data-umami-event="whatsapp-temporada" href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20un%20ramo%20de%20temporada%20%F0%9F%8C%B8" target="_blank" rel="noopener noreferrer" class="btn-primary">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A12 12 0 003.49 20.52L2 22l1.52-1.49A12 12 0 0020.52 3.48zM12 22a10 10 0 01-5.19-1.45l-.37-.22-3.8.99 1-3.72-.24-.38A10 10 0 1112 22zm5.54-7.47c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.95 1.16-.17.2-.35.22-.65.07a8.2 8.2 0 01-2.42-1.5 9.1 9.1 0 01-1.67-2.09c-.17-.3 0-.46.13-.61l.44-.51c.14-.17.18-.3.27-.5.09-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.23-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.03 1-1.03 2.45s1.05 2.84 1.2 3.04c.14.2 2.07 3.16 5.01 4.43.7.3 1.25.48 1.68.61.7.22 1.34.19 1.85.12.56-.08 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
         Cuéntame qué&nbsp;imaginas
       </a>
@@ -2850,7 +2853,7 @@
       <p class="reveal">No tenemos catálogo: cada ramo se crea para ti. Cuéntanos qué buscas en 5 pasos, elige la fecha de entrega (necesitamos al menos 4 días de antelación) y te preparamos una propuesta a tu&nbsp;medida.</p>
       <div class="aviso-corona" id="aviso-corona">
         <p><em>Coronas de Navidad.</em> Puedes pedir la tuya hasta el 21&nbsp;de&nbsp;diciembre.</p>
-        <a href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20una%20corona%20de%20Navidad" target="_blank" rel="noopener noreferrer" class="btn-primary">Pedir mi corona</a>
+        <a data-umami-event="whatsapp-navidad" href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20una%20corona%20de%20Navidad" target="_blank" rel="noopener noreferrer" class="btn-primary">Pedir mi corona</a>
       </div>
       <script>
         // El aviso desaparece solo pasado el 21 de diciembre de 2026
@@ -3142,7 +3145,7 @@
           <a href="https://www.instagram.com/mirfloresatelier" target="_blank" rel="noopener noreferrer" aria-label="Instagram de MirFlores Atelier (@mirfloresatelier)">
             <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           </a>
-          <a href="https://wa.me/34722421637" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de MirFlores Atelier">
+          <a data-umami-event="whatsapp-footer" href="https://wa.me/34722421637" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de MirFlores Atelier">
             <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A12 12 0 003.49 20.52L2 22l1.52-1.49A12 12 0 0020.52 3.48zM12 22a10 10 0 01-5.19-1.45l-.37-.22-3.8.99 1-3.72-.24-.38A10 10 0 1112 22zm5.54-7.47c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.95 1.16-.17.2-.35.22-.65.07a8.2 8.2 0 01-2.42-1.5 9.1 9.1 0 01-1.67-2.09c-.17-.3 0-.46.13-.61l.44-.51c.14-.17.18-.3.27-.5.09-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.23-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.03 1-1.03 2.45s1.05 2.84 1.2 3.04c.14.2 2.07 3.16 5.01 4.43.7.3 1.25.48 1.68.61.7.22 1.34.19 1.85.12.56-.08 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
           </a>
         </div>
@@ -3191,7 +3194,7 @@
   </div>
 
   <!-- ── WA FLOTANTE ───────────────────────────────────── -->
-  <a
+  <a data-umami-event="whatsapp-flotante"
     href="https://wa.me/34722421637?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20de%20mis%20flores%20%F0%9F%8C%B8"
     class="wa-float"
     target="_blank"
@@ -3206,6 +3209,13 @@
   <script>
   (function() {
     'use strict';
+
+    /* ── Medición (Umami). Si está bloqueado, no hace nada ── */
+    function medir(evento) {
+      if (window.umami) window.umami.track(evento);
+    }
+    var avisoTalleres = document.querySelector('.talleres-aviso a');
+    if (avisoTalleres) avisoTalleres.addEventListener('click', function() { medir('whatsapp-talleres'); });
 
     /* ── NAV scroll blur ──────────────────────────── */
     const nav = document.getElementById('nav');
@@ -3507,6 +3517,7 @@
       function crearWa(texto, etiqueta) {
         var a = document.createElement('a');
         a.className = 'cal-wa';
+        a.setAttribute('data-umami-event', 'whatsapp-talleres');
         a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(texto);
         a.target = '_blank';
         a.rel = 'noopener noreferrer';
@@ -3588,6 +3599,7 @@
             if (e.pago) {
               var pay = document.createElement('a');
               pay.className = 'cal-wa';
+              pay.setAttribute('data-umami-event', ('stripe-' + nombre + ' ' + e.fecha).slice(0, 50));
               pay.href = e.pago; pay.target = '_blank'; pay.rel = 'noopener noreferrer';
               pay.textContent = 'Reservar y pagar online';
               row.appendChild(pay);
@@ -3707,6 +3719,7 @@
         (mensaje ? '*Mensaje:* ' + mensaje : '');
 
       var waUrl = 'https://wa.me/34722421637?text=' + encodeURIComponent(text);
+      medir('whatsapp-talleres');
       window.open(waUrl, '_blank', 'noopener,noreferrer');
     });
 
@@ -3719,6 +3732,7 @@
       var ramoStepNames = ['Ocasión', 'Colores', 'Estilo', 'Flores', 'Resumen'];
       var ramoTotalSteps = ramoPanels.length;
       var ramoSelections = { ocasion: '', color: '', estilo: '', flores: [] };
+      var ramoCompletadoMedido = false;
 
       function ramoUpdateResumen() {
         var elOcasion = document.getElementById('ramo-resumen-ocasion');
@@ -3741,7 +3755,10 @@
           dot.classList.toggle('done', s < n);
         });
         if (ramoCaption) ramoCaption.textContent = 'Paso ' + n + ' de ' + ramoTotalSteps + ' — ' + ramoStepNames[n - 1];
-        if (n === ramoTotalSteps) ramoUpdateResumen();
+        if (n === ramoTotalSteps) {
+          ramoUpdateResumen();
+          if (!ramoCompletadoMedido) { ramoCompletadoMedido = true; medir('ramo-completado'); }
+        }
         if (moveFocus) {
           var heading = ramoPanels[n - 1].querySelector('.ramo-panel-title');
           if (heading) heading.focus();
@@ -3857,6 +3874,7 @@
             (notas ? '\n*Observaciones:* ' + notas : '');
 
           var ramoWaUrl = 'https://wa.me/34722421637?text=' + encodeURIComponent(ramoText);
+          medir('whatsapp-ramo');
           window.open(ramoWaUrl, '_blank', 'noopener,noreferrer');
         });
       }
