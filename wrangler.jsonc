@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mirflores",
+  "compatibility_date": "2026-12-27",
+  // Solo archivos estaticos (sin "main"): unicamente se publica public/
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  // URL de produccion y de vista previa en workers.dev
+  "workers_dev": true,
+  "preview_urls": true,
+  "previews": {}
+}
